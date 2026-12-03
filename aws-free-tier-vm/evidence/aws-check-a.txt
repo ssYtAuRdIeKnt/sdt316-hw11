@@ -1,0 +1,2 @@
+$ aws ec2 describe-instances (running/pending, eu-central-1)
+(end)

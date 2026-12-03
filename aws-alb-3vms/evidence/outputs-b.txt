@@ -1,0 +1,16 @@
+alb_url = "http://tf-student-alb-alb-936467285.eu-central-1.elb.amazonaws.com"
+ssh_commands = [
+  "ssh -i ~/.ssh/id_ed25519 ubuntu@3.71.101.128",
+  "ssh -i ~/.ssh/id_ed25519 ubuntu@18.197.148.101",
+  "ssh -i ~/.ssh/id_ed25519 ubuntu@54.93.248.8",
+]
+vm_availability_zones = [
+  "eu-central-1a",
+  "eu-central-1c",
+  "eu-central-1b",
+]
+vm_public_ips = [
+  "3.71.101.128",
+  "18.197.148.101",
+  "54.93.248.8",
+]

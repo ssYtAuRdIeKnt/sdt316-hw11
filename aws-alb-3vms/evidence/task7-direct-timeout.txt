@@ -1,0 +1,5 @@
+$ curl -v -m 5 http://3.71.101.128
+*   Trying 3.71.101.128:80...
+* Connection timed out after 5002 milliseconds
+* closing connection #0
+curl: (28) Connection timed out after 5002 milliseconds

@@ -1,0 +1,2 @@
+$ terraform state list
+(lines: 0)
