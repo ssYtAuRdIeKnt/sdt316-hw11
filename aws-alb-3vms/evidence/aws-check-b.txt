@@ -1,0 +1,6 @@
+$ terraform state list
+(lines: 0)
+$ running/pending instances
+$ load balancers
+$ target groups
+(end)

@@ -1,0 +1,8 @@
+Script started on 2026-11-12 01:52:21+00:00 [TERM="screen-256color" TTY="/dev/pts/2" COLUMNS="157" LINES="32"]
+Warning: Permanently added '3.71.101.128' (ED25519) to the list of known hosts.
+[on VM] ubuntu@ip-172-31-31-195
+01:52:22 $ sudo systemctl stop nginx
+01:52:23 $ systemctl is-active nginx
+inactive
+
+Script done on 2026-11-12 01:52:23+00:00 [COMMAND_EXIT_CODE="3"]

@@ -1,0 +1,14 @@
+Script started on 2026-11-12 01:23:09+00:00 [TERM="screen-256color" TTY="/dev/pts/2" COLUMNS="157" LINES="32"]
+Warning: Permanently added '35.156.221.78' (ED25519) to the list of known hosts.
+[on VM] ubuntu@ip-172-31-27-174
+$ systemctl is-active nginx
+active
+$ curl -s localhost
+<h1>Hello from Terraform!</h1>
+<p>Instance: ip-172-31-27-174</p>
+$ tail -3 /var/log/cloud-init-output.log
+Synchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable nginx
+Cloud-init v. 26.2-0ubuntu1~24.04.2 finished at Thu, 12 Nov 2026 01:22:35 +0000. Datasource DataSourceEc2Local.  Up 37.57 seconds
+
+Script done on 2026-11-12 01:23:10+00:00 [COMMAND_EXIT_CODE="0"]

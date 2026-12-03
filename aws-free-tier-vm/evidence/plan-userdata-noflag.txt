@@ -1,0 +1,53 @@
+data.aws_ami.ubuntu: Reading...
+data.aws_vpc.default: Reading...
+aws_key_pair.this: Refreshing state... [id=tf-student-demo-key]
+data.aws_ami.ubuntu: Read complete after 0s [id=ami-04bbcae8eccec8bce]
+data.aws_vpc.default: Read complete after 1s [id=vpc-079f48af6ece8ad43]
+data.aws_subnets.default: Reading...
+aws_security_group.vm: Refreshing state... [id=sg-070845e09048c51a3]
+data.aws_subnets.default: Read complete after 0s [id=eu-central-1]
+aws_instance.vm: Refreshing state... [id=i-0fcb4135912c9e7c0]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  ~ update in-place
+
+Terraform will perform the following actions:
+
+  # aws_instance.vm will be updated in-place
+  ~ resource "aws_instance" "vm" {
+        id                                   = "i-0fcb4135912c9e7c0"
+      ~ public_dns                           = "ec2-35-156-221-78.eu-central-1.compute.amazonaws.com" -> (known after apply)
+      ~ public_ip                            = "35.156.221.78" -> (known after apply)
+        tags                                 = {
+            "Name"  = "tf-student-demo-vm"
+            "Owner" = "Yaroslav Kalinichenko"
+        }
+      ~ user_data                            = <<-EOT
+            #!/bin/bash
+            set -eux
+            apt-get update -y
+            apt-get install -y nginx
+            cat > /var/www/html/index.html <<HTML
+          - <h1>Hello from Terraform!</h1>
+          + <h1>Hello from Yaroslav!</h1>
+            <p>Instance: $(hostname)</p>
+            HTML
+            systemctl enable --now nginx
+        EOT
+        # (38 unchanged attributes hidden)
+
+        # (9 unchanged blocks hidden)
+    }
+
+Plan: 0 to add, 1 to change, 0 to destroy.
+
+Changes to Outputs:
+  ~ public_ip   = "35.156.221.78" -> (known after apply)
+  ~ ssh_command = "ssh -i ~/.ssh/id_ed25519 ubuntu@35.156.221.78" -> (known after apply)
+  ~ web_url     = "http://35.156.221.78" -> (known after apply)
+
+─────────────────────────────────────────────────────────────────────────────
+
+Note: You didn't use the -out option to save this plan, so Terraform can't
+guarantee to take exactly these actions if you run "terraform apply" now.

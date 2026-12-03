@@ -1,0 +1,7 @@
+Script started on 2026-11-12 01:53:43+00:00 [TERM="screen-256color" TTY="/dev/pts/2" COLUMNS="157" LINES="36"]
+[on VM] ubuntu@ip-172-31-31-195
+01:53:43 $ sudo systemctl start nginx
+01:53:43 $ systemctl is-active nginx
+active
+
+Script done on 2026-11-12 01:53:43+00:00 [COMMAND_EXIT_CODE="0"]

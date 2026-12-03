@@ -1,0 +1,5 @@
+ami_used = "ami-04bbcae8eccec8bce (ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server-20261108)"
+instance_id = "i-0fcb4135912c9e7c0"
+public_ip = "35.156.221.78"
+ssh_command = "ssh -i ~/.ssh/id_ed25519 ubuntu@35.156.221.78"
+web_url = "http://35.156.221.78"

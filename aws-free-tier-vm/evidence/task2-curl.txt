@@ -1,0 +1,4 @@
+Thu Nov 12 01:23:04 AM UTC 2026
+$ curl -s http://35.156.221.78
+<h1>Hello from Terraform!</h1>
+<p>Instance: ip-172-31-27-174</p>
